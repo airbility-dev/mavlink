@@ -20,5 +20,16 @@
 |                     |     | float       | right_aileron     | deg   |
 |                     |     | float       | left_ruddervator  | deg   |
 |                     |     | float       | right_ruddervator | deg   |
+| APPROACH_PATH       | 516 | uint64_t    | time_usec         | us    |
+|                     |     | int32_t     | vehicle_lat       | degE7 |
+|                     |     | int32_t     | vehicle_lon       | degE7 |
+|                     |     | float       | vehicle_alt       | m     |
+|                     |     | int32_t     | aim_lat           | degE7 |
+|                     |     | int32_t     | aim_lon           | degE7 |
+|                     |     | float       | aim_alt           | m     |
+|                     |     | int32_t     | trail_lat         | degE7 |
+|                     |     | int32_t     | trail_lon         | degE7 |
+|                     |     | float       | trail_alt         | m     |
+|                     |     | float       | course            | rad   |
 
 
